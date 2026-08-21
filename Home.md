@@ -2,7 +2,7 @@ Welcome to the fuszerka wiki!
 
 Under construction
 
-* Live demo: https://joric.github.io/fuszerka
+* Interactive Map: https://joric.github.io/fuszerka
 * Source code: https://github.com/joric/fuszerka
 * Tileset: https://github.com/joric/fuszerka_tileset
 * Other maps: https://github.com/joric/maps/wiki
