@@ -1,0 +1,9 @@
+Welcome to the fuszerka wiki!
+
+Live demo: https://joric.github.io/fuszerka
+Source code: https://github.com/joric/fuszerka
+
+## Development
+
+I used BepInEx scripts for capturing tileset and markers, see scripts directory.
+You simply install BepInEx and Unity Explorer plugin, then paste scripts to C# console.
