@@ -1,7 +1,9 @@
 Welcome to the fuszerka wiki!
 
-Live demo: https://joric.github.io/fuszerka
-Source code: https://github.com/joric/fuszerka
+Under construction
+
+* Live demo: https://joric.github.io/fuszerka
+* Source code: https://github.com/joric/fuszerka
 
 ## Development
 
