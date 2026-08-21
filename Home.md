@@ -8,4 +8,4 @@ Under construction
 ## Development
 
 I used BepInEx scripts for capturing tileset and markers, see [scripts](https://github.com/joric/fuszerka/tree/main/scripts) directory.
-You simply install BepInEx and Unity Explorer plugin, run and load the game, then paste scripts to C# console.
+You simply install BepInEx and Unity Explorer plugin, run and load the game, then paste script to C# console and click "Compile".
