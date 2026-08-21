@@ -1,6 +1,6 @@
 Welcome to the fuszerka wiki!
 
-Under construction
+Under construction, not much for now, but you can search for stuff like Krystyna, for example.
 
 * Interactive Map: https://joric.github.io/fuszerka
 * Source code: https://github.com/joric/fuszerka
