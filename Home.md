@@ -1,6 +1,6 @@
 Welcome to the fuszerka wiki!
 
-Under construction, not much for now, but you can search for stuff like Krystyna, for example. Game version is 1.3.003.
+Under construction, not much for now, but you can search for stuff like Krystyna, for example. Game version is 1.3.0003.
 
 * Interactive Map: https://joric.github.io/fuszerka
 * Source code: https://github.com/joric/fuszerka
