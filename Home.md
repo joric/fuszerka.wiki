@@ -13,4 +13,5 @@ You simply install BepInEx 5 and Unity Explorer 5 mono plugin, run and load the 
 
 ## References
 
+* Steam: https://steamcommunity.com/app/2904040/discussions/
 * Joric's Maps: https://github.com/joric/maps/wiki
