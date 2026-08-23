@@ -13,7 +13,7 @@ You simply install BepInEx 5 and Unity Explorer 5 mono plugin, run and load the 
 
 ## Localization
 
-Localization is currently regex-based, the proper one overcomplicates the export script. If anything try to combine localization table export scripts and marker export scripts, it would have to travel down the hierarchy and it's still pretty unreliable.
+Localization is currently regex-based, the proper one overcomplicates the export script. If anything try to combine localization table export scripts and marker export scripts, it would have to account for all in-game structures.
 
 ## References
 
