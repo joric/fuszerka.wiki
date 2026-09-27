@@ -8,7 +8,7 @@ Under construction, not much for now, but you can search for stuff like Krystyna
 
 ## Development
 
-I used BepInEx scripts for capturing tileset and markers, see [scripts](https://github.com/joric/fuszerka/tree/main/scripts) directory.
+The map is 64k. I used BepInEx scripts for capturing tileset and markers, see [scripts](https://github.com/joric/fuszerka/tree/main/scripts) directory.
 You simply install BepInEx 5 and Unity Explorer 5 mono plugin, run and load the game, then paste script to C# console and click "Compile" to run the script.
 
 ## Localization
